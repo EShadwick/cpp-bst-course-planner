@@ -1,6 +1,3 @@
-# CS300-Analysis-Design-Week-8-
-Week 8 Journal
-
 # CS 300 — Data Structures and Algorithms Portfolio
 
 **Eric Shadwick | SNHU | April 2026**
